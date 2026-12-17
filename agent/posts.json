@@ -1,37 +1,73 @@
 [
- {
-  "id": "p1", "when": "2026-12-17 08:00", "status": "approved",
-  "title": "🥶 Atirgullaringiz sovuqda qotib qolmasin: 5 qadamli himoya",
-  "body": "Atirgul va ko'p yillik gullar uchun asosiy xavf <b>-5…-7°C dan pastga tushgan sovuq</b>, ayniqsa qor yog'masdan kelgan sovuq. Himoyani sovuq kelishidan oldin boshlang.\n\n1. Buta tagidagi to'kilgan barglar va quruq shoxlarni yig'ishtiring (zamburug' sporalari ularda qishlaydi).\n2. Buta tagiga <b>20–30 sm</b> balandlikda quruq tuproq yoki kompost uying.\n3. Shoxlarni yengil bog'lab, <b>agrovolokno</b> bilan o'rang.\n4. Ustidan yoy yoki quticha qo'ying, yon tomonini havo uchun ochiq qoldiring.\n5. <b>Polietilenni to'g'ridan-to'g'ri o'ramang</b>, ostida namlik yig'ilib shoxlar chiriydi.\n\nIdishdagi gullarni ochiq havoda qoldirmang: ildizi tez muzlaydi. Sovuq, lekin muzlamaydigan joyga (ayvon, omborxona) ko'chiring.\n\nSizda qaysi gullar bor? Izohda yozing 👇",
-  "hashtags": ["#qishdaparvarish", "#atirgul", "#bogbonustoz", "#gulparvarishi"],
-  "goal": "Saqlash va ulashish"
- },
- {
-  "id": "p2", "when": "2026-12-22 19:00", "status": "approved",
-  "title": "🔍 Gulingizda bu belgilar bormi? Kasallikni 1 daqiqada aniqlang",
-  "body": "Kasallik dastlabki bosqichda osongina davolanadi. Barglarga qarang:\n\n• Oq, un singari qoplama → <b>un shudring</b>\n• Qora-jigarrang dog'lar, atrofi sarg'ayadi → <b>qora dog'</b>\n• Barg orqasida to'q-sariq chang → <b>zang kasalligi</b>\n• To'rsimon ipcha, sarg'ayish → <b>o'rgimchakkana</b>\n• Yosh novdalarda mayda hasharotlar → <b>shira</b>\n\nBirinchi yordam: kasal barglarni terib <b>yoqing yoki chiqindiga tashlang</b> (kompostga solmang), ustidan sug'ormang. Fungitsidni faqat idishdagi yo'riqnoma bo'yicha, quruq va shamolsiz kunda ishlating.\n\nGulingiz kasallanganmi? Rasmini izohga yuboring, birga aniqlaymiz 📸",
-  "hashtags": ["#gulkasalliklari", "#unshudring", "#bogbonustoz", "#osimlikdavolash"],
-  "goal": "Muloqot (izohlar)"
- },
- {
-  "id": "p3", "when": "2026-12-23 19:00", "status": "approved",
-  "title": "🌱 Uyda ko'chat yetishtirish: urug'dan gulgacha 6 qadam",
-  "body": "Urug'dan o'zingiz o'stirish tayyor ko'chatdan arzon va tanlov keng. Petuniya, salviya, lobeliya uchun ekish <b>fevral–mart</b>da boshlanadi, hozir idish, tuproq va urug'ni tayyorlang.\n\n1. Tagi teshikli idish, oldin yuvilgan.\n2. Yengil ko'chat tuprog'i (torf + perlit), ekishdan oldin namlangan.\n3. Mayda urug'larni ustiga sepib, <b>ko'mmang</b>.\n4. <b>22–25°C</b> va kuniga 12–14 soat yorug'lik (kerak bo'lsa fitolampa).\n5. Purkagich yoki idish tagidan sug'oring.\n6. 2 ta chin barg chiqqach alohida idishga ko'chiring.\n\n⚠️ Eng ko'p xato: ortiqcha sug'orish, bu \"qora oyoq\" kasalligini keltiradi. Ochiq yerga <b>aprel oxiri–may</b>da, qaytma sovuq o'tgach ekiladi.\n\nQaysi gulni birinchi ekmoqchisiz?",
-  "hashtags": ["#kochat", "#petuniya", "#bogbonustoz", "#urugdangul"],
-  "goal": "Yangi obunachilar jalb qilish"
- },
- {
-  "id": "p4", "when": "2026-12-24 19:00", "status": "approved",
-  "title": "💧 Bog'ingiz uchun tomchilatib sug'orish: nega va qanday?",
-  "body": "Tomchilatib sug'orish suvni to'g'ridan-to'g'ri ildizga beradi, bug'lanishni kamaytiradi va barglarni quruq saqlaydi (zamburug' xavfi ham kamayadi).\n\n1. Bog' rejasini chizing, gul va daraxt o'rnini belgilang.\n2. Suv manbasi: vodoprovod yoki bak (bak yerdan kamida 1–1,5 m balandda).\n3. Filtr, bosim reduktori va asosiy quvur.\n4. Qatorlarga tomchilatgich lenta yoki daraxtlar uchun alohida tomizgichlar.\n5. Taymer o'rnating, sug'orish <b>erta ertalab yoki kechqurun</b>.\n\n💡 Qumloq tuproq tez quriydi (tez-tez, kam), gilli tuproq kam lekin chuqur sug'oriladi. Mulcha namlikni uzoqroq saqlaydi.\n\nBog'ingiz maydoni qancha? Yozing, taxminiy sxema tavsiya qilaman.",
-  "hashtags": ["#tomchilatibsugorish", "#sugorishtizimi", "#bogbonustoz", "#suvtejash"],
-  "goal": "Maslahat xizmatini reklama qilish"
- },
- {
-  "id": "p5", "when": "2026-12-25 19:00", "status": "approved",
-  "title": "✂️ Atirgulni to'g'ri qirqish: 7 oltin qoida",
-  "body": "To'g'ri qirqish atirgulning gullashi va umrini belgilaydi. Asosiy qirqish <b>bahorda (mart)</b>, qopqoq olingach, kurtaklar bo'rtganda qilinadi.\n\n1. Faqat o'tkir, spirt bilan tozalangan qaychi.\n2. <b>45° burchak</b>, kurtakdan ~5 mm yuqorida, kurtak tashqariga qarasin.\n3. Avval quruq, qora va kasal novdalarni sog'lom oq o'zakkacha kesing.\n4. Ingichka va butaning ichiga o'sayotgan shoxlarni olib tashlang.\n5. Gibrid choy atirguli: 3–5 kurtak qoldiring; floribunda: 5–7; chirmashuvchilar: yengil qirqing.\n6. Qalin kesilgan joylarni bog' bo'yog'i bilan yoping.\n7. Qirqishdan keyin butani oziqlantiring.\n\n❌ Eng ko'p xato: juda erta qirqish, yosh kurtaklar muzlaydi.\n\nEng ko'p duch kelgan muammoingizni yozing, keyingi postda javob beraman 👇",
-  "hashtags": ["#atirgulqirqish", "#atirgul", "#bogbonustoz", "#gulparvarishi"],
-  "goal": "Savol-javob, jamoa yig'ish"
- }
+  {
+    "id": "p1",
+    "when": "2026-12-17 08:00",
+    "status": "sent",
+    "title": "🥶 Atirgullaringiz sovuqda qotib qolmasin: 5 qadamli himoya",
+    "body": "Atirgul va ko'p yillik gullar uchun asosiy xavf <b>-5…-7°C dan pastga tushgan sovuq</b>, ayniqsa qor yog'masdan kelgan sovuq. Himoyani sovuq kelishidan oldin boshlang.\n\n1. Buta tagidagi to'kilgan barglar va quruq shoxlarni yig'ishtiring (zamburug' sporalari ularda qishlaydi).\n2. Buta tagiga <b>20–30 sm</b> balandlikda quruq tuproq yoki kompost uying.\n3. Shoxlarni yengil bog'lab, <b>agrovolokno</b> bilan o'rang.\n4. Ustidan yoy yoki quticha qo'ying, yon tomonini havo uchun ochiq qoldiring.\n5. <b>Polietilenni to'g'ridan-to'g'ri o'ramang</b>, ostida namlik yig'ilib shoxlar chiriydi.\n\nIdishdagi gullarni ochiq havoda qoldirmang: ildizi tez muzlaydi. Sovuq, lekin muzlamaydigan joyga (ayvon, omborxona) ko'chiring.\n\nSizda qaysi gullar bor? Izohda yozing 👇",
+    "hashtags": [
+      "#qishdaparvarish",
+      "#atirgul",
+      "#bogbonustoz",
+      "#gulparvarishi"
+    ],
+    "goal": "Saqlash va ulashish",
+    "sent_at": "2026-12-17 10:22"
+  },
+  {
+    "id": "p2",
+    "when": "2026-12-22 19:00",
+    "status": "approved",
+    "title": "🔍 Gulingizda bu belgilar bormi? Kasallikni 1 daqiqada aniqlang",
+    "body": "Kasallik dastlabki bosqichda osongina davolanadi. Barglarga qarang:\n\n• Oq, un singari qoplama → <b>un shudring</b>\n• Qora-jigarrang dog'lar, atrofi sarg'ayadi → <b>qora dog'</b>\n• Barg orqasida to'q-sariq chang → <b>zang kasalligi</b>\n• To'rsimon ipcha, sarg'ayish → <b>o'rgimchakkana</b>\n• Yosh novdalarda mayda hasharotlar → <b>shira</b>\n\nBirinchi yordam: kasal barglarni terib <b>yoqing yoki chiqindiga tashlang</b> (kompostga solmang), ustidan sug'ormang. Fungitsidni faqat idishdagi yo'riqnoma bo'yicha, quruq va shamolsiz kunda ishlating.\n\nGulingiz kasallanganmi? Rasmini izohga yuboring, birga aniqlaymiz 📸",
+    "hashtags": [
+      "#gulkasalliklari",
+      "#unshudring",
+      "#bogbonustoz",
+      "#osimlikdavolash"
+    ],
+    "goal": "Muloqot (izohlar)"
+  },
+  {
+    "id": "p3",
+    "when": "2026-12-23 19:00",
+    "status": "approved",
+    "title": "🌱 Uyda ko'chat yetishtirish: urug'dan gulgacha 6 qadam",
+    "body": "Urug'dan o'zingiz o'stirish tayyor ko'chatdan arzon va tanlov keng. Petuniya, salviya, lobeliya uchun ekish <b>fevral–mart</b>da boshlanadi, hozir idish, tuproq va urug'ni tayyorlang.\n\n1. Tagi teshikli idish, oldin yuvilgan.\n2. Yengil ko'chat tuprog'i (torf + perlit), ekishdan oldin namlangan.\n3. Mayda urug'larni ustiga sepib, <b>ko'mmang</b>.\n4. <b>22–25°C</b> va kuniga 12–14 soat yorug'lik (kerak bo'lsa fitolampa).\n5. Purkagich yoki idish tagidan sug'oring.\n6. 2 ta chin barg chiqqach alohida idishga ko'chiring.\n\n⚠️ Eng ko'p xato: ortiqcha sug'orish, bu \"qora oyoq\" kasalligini keltiradi. Ochiq yerga <b>aprel oxiri–may</b>da, qaytma sovuq o'tgach ekiladi.\n\nQaysi gulni birinchi ekmoqchisiz?",
+    "hashtags": [
+      "#kochat",
+      "#petuniya",
+      "#bogbonustoz",
+      "#urugdangul"
+    ],
+    "goal": "Yangi obunachilar jalb qilish"
+  },
+  {
+    "id": "p4",
+    "when": "2026-12-24 19:00",
+    "status": "approved",
+    "title": "💧 Bog'ingiz uchun tomchilatib sug'orish: nega va qanday?",
+    "body": "Tomchilatib sug'orish suvni to'g'ridan-to'g'ri ildizga beradi, bug'lanishni kamaytiradi va barglarni quruq saqlaydi (zamburug' xavfi ham kamayadi).\n\n1. Bog' rejasini chizing, gul va daraxt o'rnini belgilang.\n2. Suv manbasi: vodoprovod yoki bak (bak yerdan kamida 1–1,5 m balandda).\n3. Filtr, bosim reduktori va asosiy quvur.\n4. Qatorlarga tomchilatgich lenta yoki daraxtlar uchun alohida tomizgichlar.\n5. Taymer o'rnating, sug'orish <b>erta ertalab yoki kechqurun</b>.\n\n💡 Qumloq tuproq tez quriydi (tez-tez, kam), gilli tuproq kam lekin chuqur sug'oriladi. Mulcha namlikni uzoqroq saqlaydi.\n\nBog'ingiz maydoni qancha? Yozing, taxminiy sxema tavsiya qilaman.",
+    "hashtags": [
+      "#tomchilatibsugorish",
+      "#sugorishtizimi",
+      "#bogbonustoz",
+      "#suvtejash"
+    ],
+    "goal": "Maslahat xizmatini reklama qilish"
+  },
+  {
+    "id": "p5",
+    "when": "2026-12-25 19:00",
+    "status": "approved",
+    "title": "✂️ Atirgulni to'g'ri qirqish: 7 oltin qoida",
+    "body": "To'g'ri qirqish atirgulning gullashi va umrini belgilaydi. Asosiy qirqish <b>bahorda (mart)</b>, qopqoq olingach, kurtaklar bo'rtganda qilinadi.\n\n1. Faqat o'tkir, spirt bilan tozalangan qaychi.\n2. <b>45° burchak</b>, kurtakdan ~5 mm yuqorida, kurtak tashqariga qarasin.\n3. Avval quruq, qora va kasal novdalarni sog'lom oq o'zakkacha kesing.\n4. Ingichka va butaning ichiga o'sayotgan shoxlarni olib tashlang.\n5. Gibrid choy atirguli: 3–5 kurtak qoldiring; floribunda: 5–7; chirmashuvchilar: yengil qirqing.\n6. Qalin kesilgan joylarni bog' bo'yog'i bilan yoping.\n7. Qirqishdan keyin butani oziqlantiring.\n\n❌ Eng ko'p xato: juda erta qirqish, yosh kurtaklar muzlaydi.\n\nEng ko'p duch kelgan muammoingizni yozing, keyingi postda javob beraman 👇",
+    "hashtags": [
+      "#atirgulqirqish",
+      "#atirgul",
+      "#bogbonustoz",
+      "#gulparvarishi"
+    ],
+    "goal": "Savol-javob, jamoa yig'ish"
+  }
 ]
