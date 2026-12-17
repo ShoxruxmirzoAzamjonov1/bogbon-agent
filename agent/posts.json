@@ -2,7 +2,7 @@
   {
     "id": "p1",
     "when": "2026-12-17 08:00",
-    "status": "sent",
+    "status": "approved",
     "title": "🥶 Atirgullaringiz sovuqda qotib qolmasin: 5 qadamli himoya",
     "body": "Atirgul va ko'p yillik gullar uchun asosiy xavf <b>-5…-7°C dan pastga tushgan sovuq</b>, ayniqsa qor yog'masdan kelgan sovuq. Himoyani sovuq kelishidan oldin boshlang.\n\n1. Buta tagidagi to'kilgan barglar va quruq shoxlarni yig'ishtiring (zamburug' sporalari ularda qishlaydi).\n2. Buta tagiga <b>20–30 sm</b> balandlikda quruq tuproq yoki kompost uying.\n3. Shoxlarni yengil bog'lab, <b>agrovolokno</b> bilan o'rang.\n4. Ustidan yoy yoki quticha qo'ying, yon tomonini havo uchun ochiq qoldiring.\n5. <b>Polietilenni to'g'ridan-to'g'ri o'ramang</b>, ostida namlik yig'ilib shoxlar chiriydi.\n\nIdishdagi gullarni ochiq havoda qoldirmang: ildizi tez muzlaydi. Sovuq, lekin muzlamaydigan joyga (ayvon, omborxona) ko'chiring.\n\nSizda qaysi gullar bor? Izohda yozing 👇",
     "hashtags": [
@@ -11,8 +11,7 @@
       "#bogbonustoz",
       "#gulparvarishi"
     ],
-    "goal": "Saqlash va ulashish",
-    "sent_at": "2026-12-17 10:22"
+    "goal": "Saqlash va ulashish"
   },
   {
     "id": "p2",
