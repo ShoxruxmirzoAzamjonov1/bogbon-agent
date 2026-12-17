@@ -1,5 +1,16 @@
 [
   {
+    "id": "test1",
+    "when": "2026-12-17 08:00",
+    "status": "approved",
+    "title": "Sinov",
+    "body": "Bu sinov xabari, e'tibor bermang.",
+    "hashtags": [
+      "#sinov"
+    ],
+    "goal": "Sinov"
+  },
+  {
     "id": "p1",
     "when": "2026-12-17 08:00",
     "status": "sent",
