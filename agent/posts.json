@@ -62,7 +62,7 @@
   {
     "id": "p5",
     "when": "2026-12-25 19:00",
-    "status": "approved",
+    "status": "sent",
     "title": "✂️ Atirgulni to'g'ri qirqish: 7 oltin qoida",
     "body": "To'g'ri qirqish atirgulning gullashi va umrini belgilaydi. Asosiy qirqish <b>bahorda (mart)</b>, qopqoq olingach, kurtaklar bo'rtganda qilinadi.\n\n1. Faqat o'tkir, spirt bilan tozalangan qaychi.\n2. <b>45° burchak</b>, kurtakdan ~5 mm yuqorida, kurtak tashqariga qarasin.\n3. Avval quruq, qora va kasal novdalarni sog'lom oq o'zakkacha kesing.\n4. Ingichka va butaning ichiga o'sayotgan shoxlarni olib tashlang.\n5. Gibrid choy atirguli: 3–5 kurtak qoldiring; floribunda: 5–7; chirmashuvchilar: yengil qirqing.\n6. Qalin kesilgan joylarni bog' bo'yog'i bilan yoping.\n7. Qirqishdan keyin butani oziqlantiring.\n\n❌ Eng ko'p xato: juda erta qirqish, yosh kurtaklar muzlaydi.\n\nEng ko'p duch kelgan muammoingizni yozing, keyingi postda javob beraman 👇",
     "hashtags": [
@@ -71,6 +71,7 @@
       "#bogbonustoz",
       "#gulparvarishi"
     ],
-    "goal": "Savol-javob, jamoa yig'ish"
+    "goal": "Savol-javob, jamoa yig'ish",
+    "sent_at": "2026-12-25 22:10"
   }
 ]
